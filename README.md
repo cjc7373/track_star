@@ -1,3 +1,10 @@
+## 2026-11-23
+
+Added:
+- [zortos293/Lichii](https://github.com/zortos293/Lichii)
+- [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine)
+
+
 ## 2026-10-28
 
 Added:
