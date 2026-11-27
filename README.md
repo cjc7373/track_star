@@ -1,3 +1,13 @@
+## 2026-11-27
+
+Added:
+- [Vialibrex/FlClash](https://github.com/Vialibrex/FlClash)
+
+
+Deleted:
+- [chen08209/FlClash](https://github.com/chen08209/FlClash)
+
+
 ## 2026-11-23
 
 Added:
