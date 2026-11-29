@@ -34,7 +34,7 @@
 [compiler-explorer/compiler-explorer](https://github.com/compiler-explorer/compiler-explorer)
 [skyzh/type-exercise-in-rust](https://github.com/skyzh/type-exercise-in-rust)
 [qwqcode/SubRenamer](https://github.com/qwqcode/SubRenamer)
-[Vialibrex/FlClash](https://github.com/Vialibrex/FlClash)
+[concord-net/FlClash](https://github.com/concord-net/FlClash)
 [Zxilly/go-size-analyzer](https://github.com/Zxilly/go-size-analyzer)
 [KindleModding/WinterBreak](https://github.com/KindleModding/WinterBreak)
 [notmarek/LanguageBreak](https://github.com/notmarek/LanguageBreak)
